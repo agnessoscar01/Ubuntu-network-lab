@@ -1,0 +1,6 @@
+Status: active
+
+     To                         Action      From
+     --                         ------      ----
+[ 1] 192.168.71.10 22/tcp on enp0s8 ALLOW IN    192.168.71.1              
+
